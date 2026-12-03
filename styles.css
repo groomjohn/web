@@ -204,6 +204,33 @@ h2 {
     background: #f2edff;
 }
 
+.site-footer {
+    padding: 36px 20px;
+    background: #f7f7f7;
+    text-align: center;
+}
+
+.footer-name {
+    margin: 0 0 6px;
+    font-weight: 600;
+}
+
+.footer-genres {
+    margin: 0 0 16px;
+}
+
+.footer-email {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #7a3cf0;
+    overflow-wrap: anywhere;
+}
+
+.footer-copyright {
+    margin: 0;
+    font-size: 0.85rem;
+}
+
 @media (max-width: 600px) {
     .form-row {
         grid-template-columns: 1fr;
