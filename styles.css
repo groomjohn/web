@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: white;
+    color: #444;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.logo {
+    width: 280px;
+    max-width: 80%;
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin: 20px 0;
+    color: #7a3cf0;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+.genres {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.tagline {
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 32px;
+    border-radius: 30px;
+    background: #7a3cf0;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background: #6630c7;
+}
+
+.hero-photo {
+    padding: 20px;
+}
+
+.hero-photo img {
+    width: 100%;
+    max-width: 1200px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+.about {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #7a3cf0;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.7;
+    font-size: 1.1rem;
+}
+
+.events {
+    text-align: center;
+    padding: 40px 20px 60px;
+}
+
+.events h2 {
+    color: #7a3cf0;
+    margin-bottom: 40px;
+}
+
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.event-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.event-card h3 {
+    margin-top: 0;
+}
+
