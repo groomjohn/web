@@ -1,15 +1,24 @@
+:root {
+    --color-cream: #fbf7f2;
+    --color-charcoal: #14101a;
+    --color-charcoal-soft: #1d1726;
+    --color-amber: #e87a14;
+    --color-plum: #3c1b54;
+    --color-plum-hover: #53226e;
+}
+
 body {
     margin: 0;
-    font-family: 'Montserrat', sans-serif;
-    background: white;
-    color: #444;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--color-cream);
+    color: #332b35;
     line-height: 1.6;
 }
 
 .hero {
     text-align: center;
     padding: 34px 20px 38px;
-    background: #f8f5ff;
+    background: var(--color-cream);
 }
 
 .logo {
@@ -18,14 +27,22 @@ body {
 }
 
 h1 {
-    font-size: 3.5rem;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
     font-weight: 700;
-    margin: 20px 0;
-    color: #7a3cf0;
+    line-height: 1.15;
+    margin: 8px 0 26px;
+    color: var(--color-plum);
 }
 
-h2 {
+h1,
+h2,
+h3 {
+    font-family: 'Outfit', sans-serif;
     font-weight: 600;
+}
+
+h1 {
+    font-weight: 700;
 }
 
 .genres {
@@ -35,40 +52,45 @@ h2 {
 }
 
 .tagline {
-    font-size: clamp(1.05rem, 2vw, 1.3rem);
-    margin: 8px 0 26px;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
 }
 
 .button {
     display: inline-block;
     padding: 14px 32px;
     border-radius: 6px;
-    background: #7a3cf0;
-    color: white;
+    background: var(--color-plum);
+    color: var(--color-cream);
     text-decoration: none;
     font-weight: 600;
-    transition: 0.2s;
 }
 
 .button:hover {
-    background: #6630c7;
+    background: var(--color-plum-hover);
 }
 
 .hero-photo {
-    padding: 0;
+    width: calc(100% - 48px);
+    max-width: 1160px;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 16px;
+    background: var(--color-charcoal);
+    box-shadow: 0 18px 48px rgba(20, 16, 26, 0.32);
 }
 
 .hero-photo img {
-    width: 100%;
-    height: clamp(320px, 52vw, 720px);
     display: block;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
-    object-position: center 45%;
+    object-position: center 20%;
 }
 
 .about {
     padding: 80px 24px;
-    background: white;
+    background: var(--color-cream);
 }
 
 .about-layout {
@@ -83,14 +105,14 @@ h2 {
 .about-photo {
     display: block;
     width: 100%;
-    min-height: 380px;
-    max-height: 560px;
+    aspect-ratio: 16 / 10;
     object-fit: cover;
+    object-position: center 20%;
     border-radius: 8px;
 }
 
 .about h2 {
-    color: #7a3cf0;
+    color: var(--color-plum);
     margin: 0 0 22px;
     font-size: clamp(1.8rem, 3vw, 2.4rem);
     line-height: 1.2;
@@ -103,11 +125,11 @@ h2 {
 
 .events {
     padding: 72px 24px 80px;
-    background: #e8dfff;
+    background: var(--color-charcoal-soft);
 }
 
 .events h2 {
-    color: #7a3cf0;
+    color: var(--color-amber);
     max-width: 1000px;
     margin: 0 auto 30px;
     font-size: clamp(1.8rem, 3vw, 2.4rem);
@@ -115,40 +137,54 @@ h2 {
 
 .event-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 28px 64px;
-    max-width: 1000px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(24px, 5vw, 72px);
+    max-width: 1120px;
     margin: 0 auto;
 }
 
 .event-card {
     padding: 0;
+    text-align: center;
+}
+
+.event-icon {
+    display: block;
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 18px;
+    fill: none;
+    stroke: var(--color-amber);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .event-card h3 {
-    margin: 0 0 8px;
-    color: #7a3cf0;
-    font-size: 1.15rem;
+    margin: 0 0 10px;
+    color: var(--color-amber);
+    font-size: 1.25rem;
 }
 
 .event-card p {
     margin: 0;
+    color: var(--color-cream);
 }
 
 .performance {
     padding: 72px 24px 80px;
-    background: white;
+    background: var(--color-cream);
 }
 
 .performance h2 {
-    color: #7a3cf0;
+    color: var(--color-plum);
     max-width: 1000px;
     margin: 0 auto 14px;
     font-size: clamp(1.8rem, 3vw, 2.4rem);
 }
 
 .performance p {
-    max-width: 680px;
+    max-width: 1000px;
     margin: 0 auto 30px;
     font-size: 1.05rem;
     text-align: left;
@@ -170,8 +206,9 @@ h2 {
 
 .site-footer {
     padding: 36px 20px;
-    background: #f7f7f7;
+    background: var(--color-charcoal);
     text-align: center;
+    color: var(--color-cream);
 }
 
 .footer-name {
@@ -186,8 +223,45 @@ h2 {
 .footer-email {
     display: inline-block;
     margin-bottom: 18px;
-    color: #7a3cf0;
+    color: var(--color-amber);
     overflow-wrap: anywhere;
+}
+
+.footer-social {
+    margin: 0 0 18px;
+    color: var(--color-amber);
+}
+
+.footer-social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.footer-social-link {
+    display: inline-flex;
+    color: inherit;
+}
+
+.footer-social-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.footer-social-icon {
+    width: 32px;
+    height: 32px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.footer-social p {
+    margin: 0;
 }
 
 .footer-copyright {
@@ -200,8 +274,9 @@ h2 {
         padding: 28px 20px 32px;
     }
 
-    .hero-photo img {
-        height: 320px;
+    .hero-photo {
+        width: calc(100% - 32px);
+        border-radius: 12px;
     }
 
     .about {
@@ -214,9 +289,7 @@ h2 {
     }
 
     .about-photo {
-        min-height: 0;
-        max-height: none;
-        aspect-ratio: 4 / 3;
+        aspect-ratio: 16 / 10;
     }
 
     .events,
